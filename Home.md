@@ -39,6 +39,34 @@ To execute `texexec` command, it is necessary to install `context`. The `texexec
 
 * `sudo apt install context`
 
+**installed**
+
+```bash
+$ python -V
+Python 3.11.4
+$ texexec
+TeXExec | version 6.2.1 - 1997-2009 - PRAGMA ADE/POD
+:
+
+```
+
+```bash
+$ pip list
+Package      Version
+------------ -----------
+Genshi       0.7.9
+lxml         5.3.1
+pip          25.0.1
+pycairo      1.27.0
+pycha        0.7.1.dev0
+python-magic 0.4.27
+PyYAML       5.3.1
+relatorio    0.11.2+jp96
+setuptools   67.8.0
+six          1.17.0
+wheel        0.40.0
+```
+
 # Example
 
 ```bash
