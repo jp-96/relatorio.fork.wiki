@@ -6,13 +6,9 @@ Welcome to the relatorio.fork wiki!
 
 * `pip3 install pycairo`
 
-Installing Pycairo requires `pkg-config`` and `cairo`` including its headers. Here are some examples on how to install those for some platforms:
+Installing Pycairo requires `pkg-config`` and `cairo`` including its headers.
 
-* Ubuntu/Debian: `sudo apt install libcairo2-dev pkg-config python3-dev`
-* macOS/Homebrew: `brew install cairo pkg-config`
-* Arch Linux: `sudo pacman -S cairo pkgconf`
-* Fedora: `sudo dnf install cairo-devel pkg-config python3-devel`
-* openSUSE: `sudo zypper install cairo-devel pkg-config python3-devel`
+* `sudo apt install libcairo2-dev pkg-config python3-dev`
 
 https://pycairo.readthedocs.io/en/latest/getting_started.html
 
@@ -31,3 +27,9 @@ https://github.com/BonaFideIT/pycha3.git
 * `pip3 install relatorio@https://github.com/jp-96/relatorio.fork.git#egg=relatorio[chart,fodt]`
 
 https://github.com/jp-96/relatorio.fork.git
+
+**context**
+
+To execute `texexec` command, it is necessary to install `context`. The `texexec` command is used to render TeX files into PDFs.
+
+* `sudo apt install context`
