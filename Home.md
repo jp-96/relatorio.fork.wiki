@@ -38,3 +38,33 @@ https://github.com/jp-96/relatorio.fork.git
 To execute `texexec` command, it is necessary to install `context`. The `texexec` command is used to render TeX files into PDFs.
 
 * `sudo apt install context`
+
+# Example
+
+```bash
+
+cd examples
+
+python -m demo_chart
+python -m demo_context
+python -m demo_odf
+python -m demo_repository
+
+```
+
+**rendered**
+
+* output_basic.odt
+* output_big.odt
+* output_complicated.odt
+* output_presentation.odp
+* output_template_basic.odt
+* output_basic.pdf
+* output_columns.odt
+* output_pivot.ods
+* output_sheets.ods
+* hbar.svg
+* line.png
+* pie.png
+* vbar.svg
+
