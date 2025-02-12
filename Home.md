@@ -29,7 +29,7 @@ https://github.com/BonaFideIT/pycha3.git
 
 **relatorio**
 
-* `pip3 install relatorio@https://github.com/jp-96/relatorio.fork.git#egg=relatorio[chart,fodt]`
+* `pip3 install relatorio@git+https://github.com/jp-96/relatorio.fork.git#egg=relatorio[chart,fodt]`
 
 https://github.com/jp-96/relatorio.fork.git
 
