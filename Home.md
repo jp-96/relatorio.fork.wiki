@@ -2,6 +2,11 @@ Welcome to the relatorio.fork wiki!
 
 # Installation
 
+**preparation**
+
+* `sudo apt update`
+* `pip3 install --upgrade pip`
+
 **pycairo**
 
 * `pip3 install pycairo`
